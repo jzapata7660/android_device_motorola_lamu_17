@@ -22,7 +22,22 @@ PRODUCT_MODEL := moto g15
 PRODUCT_GMS_CLIENTID_BASE := android-motorola
 
 PRODUCT_BUILD_PROP_OVERRIDES += \
+    RisingChipset="Mediatek Helio G81 Extreme" \
+    RisingMaintainer="Madlynx" \
     BuildDesc="lamu_g-user 15 VVTA35.51-137 7eabca release-keys" \
     BuildFingerprint=motorola/lamu_ge/lamu:15/VVTA35.51-153/cebf3c:user/release-keys \
     DeviceProduct=lamu \
     SystemName=lamu_g
+
+RISING_VERSION := 9
+
+# Disable/enable blur support, false by default
+TARGET_ENABLE_BLUR := false
+
+# GMS build flags, true by default
+# Ship with GMS packages, replaces default AOSP packages with Google manufactured packages.
+WITH_GMS := true
+
+# Addons
+TARGET_PREBUILT_BCR := true
+TARGET_DEFAULT_PIXEL_LAUNCHER := true
