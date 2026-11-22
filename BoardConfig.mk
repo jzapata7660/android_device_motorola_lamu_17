@@ -57,3 +57,5 @@ TARGET_RECOVERY_DENSITY := xhdpi
 
 # Inherit the proprietary files
 include vendor/motorola/lamu/BoardConfigVendor.mk
+
+DEVICE_FRAMEWORK_COMPATIBILITY_MATRIX_FILE += device/motorola/lamu/compatibility_matrix_dolby.xml

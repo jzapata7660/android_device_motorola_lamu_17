@@ -37,3 +37,6 @@ $(call inherit-product, device/motorola/mt6768-common/mt6768.mk)
 
 # Inherit the proprietary files
 $(call inherit-product, vendor/motorola/lamu/lamu-vendor.mk)
+
+# Dolby Atmos DAX3
+$(call inherit-product, hardware/dolby/dolby.mk)
