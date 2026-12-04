@@ -15,6 +15,9 @@ BOARD_SUPER_PARTITION_SIZE := 8589934592
 # Inherit from common tree
 include device/motorola/mt6768-common/BoardConfigCommon.mk
 
+# Dolby DAX3 board-level SELinux and framework compatibility inputs.
+include hardware/dolby/BoardConfig.mk
+
 # Display
 TARGET_SCREEN_DENSITY := 400
 
@@ -57,5 +60,3 @@ TARGET_RECOVERY_DENSITY := xhdpi
 
 # Inherit the proprietary files
 include vendor/motorola/lamu/BoardConfigVendor.mk
-
-DEVICE_FRAMEWORK_COMPATIBILITY_MATRIX_FILE += device/motorola/lamu/compatibility_matrix_dolby.xml
